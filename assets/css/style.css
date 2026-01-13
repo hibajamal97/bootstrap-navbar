@@ -1,0 +1,17 @@
+.navbar .navbar-brand , .navbar .nav-link {
+color: #ffffff;
+}
+.navbar .nav-link.active {
+    color: rgba(255, 254, 254, 0.5);
+    font-weight: bold;
+}
+.nav-link{
+    transition: .5s;
+}
+.nav-link:hover {
+    color: rgba(128, 5, 5, 0.7);
+    font-weight: bold;}
+.navbar{
+    height: 100px;
+    background: linear-gradient(to right, #c92929, #000000);
+}
