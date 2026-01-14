@@ -5,10 +5,10 @@ color: #ffffff;
     color: rgba(255, 254, 254, 0.5);
     font-weight: bold;
 }
-.nav-link{
+#header .nav-link{
     transition: .5s;
 }
-.nav-link:hover {
+#header .nav-link:hover {
     color: rgba(128, 5, 5, 0.7);
     font-weight: bold;}
 .navbar{
